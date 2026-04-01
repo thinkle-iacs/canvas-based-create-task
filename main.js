@@ -1,12 +1,20 @@
-import './style.css'
-import { TextInterface } from 'text-interface';
+import { GameCanvas, GameInterface } from "simple-canvas-library";
 
-// Create a new "Text Interface"
-let ti = new TextInterface();
+let gi = new GameInterface({
+  autoresize: true,
+  fullscreen: true,
+});
 
-ti.setTitle("Hello World");
-let name = await ti.prompt("What is your name?");
-let age = await ti.promptNumber("How old are you?");
-ti.output("It is good to meet you, " + name + "!");
-ti.output("You are " + age + " years old.");
+gi.addTopBar().addTitle("My Game");
+gi.addDrawing(
+  function ({ ctx, width, height, elapsed }) {
+    // Draw "Hello World" at mid point
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#ffff00';
+    ctx.font = '48px sans-serif';
+    let offset = (elapsed / 100) % (height / 2);
+    ctx.fillText("Hello World", width / 2, height / 2 + offset);
+  }
+)
 
+gi.run();
