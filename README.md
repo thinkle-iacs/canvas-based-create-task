@@ -1,6 +1,6 @@
 # Create Task
 
-This is a repository for creating a simple Create Task using the text-interface library. The code goes in `main.js`.
+This is a repository for creating a simple Create Task using the simple-canvas library. The code goes in `main.js`.
 
 To run this, you need to run:
 
@@ -8,7 +8,7 @@ To run this, you need to run:
 npm run dev
 ```
 
-The Text Interface library is documented here:
-https://thinkle-iacs.github.io/Text-Interface-Sandbox/
+The Simple Canvas library is documented here:
+https://thinkle.github.io/simple-canvas-library/
 
-Remember you will need to use `await` and `async` to use the text interface.
+Note: the AGENTS.md file in this repository is designed to help COPILOT help you. If you use COPILOT you need to cite it in your code, and if you use AI to help you, I recommend starting by pasting in the AGENTS.md file as a helper prompt.
